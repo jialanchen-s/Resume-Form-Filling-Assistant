@@ -1,0 +1,17 @@
+node_modules/
+.wxt/
+.output/
+coverage/
+*.log
+
+# Local resume documents and release artifacts
+*.pdf
+*.doc
+*.docx
+resume-autofill-edge.zip
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+resume-autofill-source-*.zip
